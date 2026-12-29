@@ -8,7 +8,8 @@
 
 قبل از پیاده‌سازی، دیدن نمودار UML به درک بهتر کمک می‌کنه:
 
-![Singleton UML Diagram](./images/singleton-uml.png)
+<img width="671" height="452" alt="Screenshot From 2026-12-27 21-03-00" src="https://github.com/user-attachments/assets/d76752a6-31da-4490-9db1-b7336328d266" />
+
 
 برای پیاده‌سازی، اول constructor رو `private` می‌کنیم تا امکان ساخت مستقیم instance با `new` وجود نداشته باشه. بعد یک متد `static` به اسم `getInstance` می‌سازیم که وظیفه ساخت و برگردوندن instance رو بر عهده داره.
 
